@@ -1,13 +1,3 @@
----
-title: "Echoes of Exfiltration"
-ctf: "AJCCBC"
-date: 2026-12-20
-category: forensics
-difficulty: medium
-points: 0
-flag_format: "AJCCBC{...}"
-author: "Team"
----
 
 # Echoes of Exfiltration
 
